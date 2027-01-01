@@ -1,0 +1,266 @@
+Book ID,Rank,Title,Author,Year,Adaptation,Link
+B001,1,The Color Purple,Alice Walker,1985,Film,https://www.imdb.com/title/tt0088939/
+B001,1,The Color Purple,Alice Walker,2005,Broadway musical,https://www.ibdb.com/broadway-production/the-color-purple-398535
+B001,1,The Color Purple,Alice Walker,2008,Radio,https://www.bbc.co.uk/programmes/b00dr8ck
+B001,1,The Color Purple,Alice Walker,2023,Film,https://www.imdb.com/title/tt1200263/
+B002,2,To Kill a Mockingbird,Harper Lee,1962,Film,https://www.imdb.com/title/tt0056592/
+B002,2,To Kill a Mockingbird,Harper Lee,1990,Play,https://www.dramaticpublishing.com/browse/to-kill-a-mockingbird-t91
+B002,2,To Kill a Mockingbird,Harper Lee,2018,Broadway,https://www.ibdb.com/broadway-production/to-kill-a-mockingbird-518644
+B003,3,Beloved,Toni Morrison,1998,Film,https://www.imdb.com/title/tt0120603/
+B003,3,Beloved,Toni Morrison,2016,Radio,https://www.bbc.co.uk/programmes/b06tr5t3
+B005,4,As I Lay Dying,William Faulkner,1998,Stage,https://playbill.com/article/young-vic-announces-first-repertory-season-com-74491
+B005,4,As I Lay Dying,William Faulkner,2013,Film,https://www.imdb.com/title/tt1807944/
+B010,5,The Sound and the Fury,William Faulkner,1959,Film,https://www.imdb.com/title/tt0053298/
+B010,5,The Sound and the Fury,William Faulkner,2014,Film,https://www.imdb.com/title/tt3026144/
+B004,6,Their Eyes Were Watching God,Zora Neale Hurston,1983,Stage,https://thegrio.com/2012/01/18/gleam-based-on-zora-neale-hurston/
+B004,6,Their Eyes Were Watching God,Zora Neale Hurston,2005,TV film,https://www.imdb.com/title/tt0406265/
+B004,6,Their Eyes Were Watching God,Zora Neale Hurston,2011,Radio,https://www.bbc.co.uk/programmes/b036twtp
+B004,6,Their Eyes Were Watching God,Zora Neale Hurston,2012,Audio play,https://www.arthuryorinks.com/audio-plays
+B007,7,All the King's Men,Robert Penn Warren,1947,Stage,https://bookshop.org/p/books/robert-penn-warren-s-all-the-king-s-men-three-stage-versions-james-a-grimshaw-jr/ca42482b6998cbaf?ean=9780820320977
+B007,7,All the King's Men,Robert Penn Warren,1949,Radio,http://oldtimeradiodownloads.com/drama/nbc-university-theater/nbc-university-theater-49-01-16-024-all-the-kings-men
+B007,7,All the King's Men,Robert Penn Warren,1949,Film,https://www.imdb.com/title/tt0041113/
+B007,7,All the King's Men,Robert Penn Warren,1958,TV,https://www.imdb.com/title/tt0622225/
+B007,7,All the King's Men,Robert Penn Warren,1971,TV,https://www.imdb.com/title/tt0252798/
+B007,7,All the King's Men,Robert Penn Warren,1981,Opera,https://en.wikipedia.org/wiki/Willie_Stark
+B007,7,All the King's Men,Robert Penn Warren,1987,Stage,https://www.concordtheatricals.com/p/98146/all-the-kings-men-warren
+B007,7,All the King's Men,Robert Penn Warren,2006,Film,https://www.imdb.com/title/tt0405676/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1920,Film,https://www.imdb.com/title/tt0011313/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1931,Film,https://www.imdb.com/title/tt0021981/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1939,Film,https://www.imdb.com/title/tt0031020/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1955,TV,https://www.imdb.com/title/tt0046684/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1960,Film,https://www.imdb.com/title/tt0053571/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1972,Film: Hopelessly Lost,https://letterboxd.com/film/hopelessly-lost/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1974,Film,https://www.imdb.com/title/tt0071634/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1975,TV film,https://www.imdb.com/title/tt0073130/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1976,"TV series, Japan",https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1979,TV series: Huckleberry Finn and His Friends,https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1985,Broadway musical: Big River,https://www.concordtheatricals.com/p/44758/big-river
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1986,TV series,https://www.imdb.com/title/tt0088677/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1993,Film,https://www.imdb.com/title/tt0106223/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,1994,"TV series, Japan",https://www.imdb.com/title/tt2148152/
+B017,8,The Adventures of Huckleberry Finn,Mark Twain,2012,"Film, Germany",https://www.imdb.com/title/tt2081266/
+B008,9,Invisible Man,Ralph Ellison,2012,Stage,https://www.courttheatre.org/season-tickets/2011-2012-season/invisible-man/
+B011,11,The Heart Is A Lonely Hunter,Carson McCullers,1968,Film,https://www.imdb.com/title/tt0063050/
+B011,11,The Heart Is A Lonely Hunter,Carson McCullers,2005,Stage,https://www.concordtheatricals.com/p/99959/the-heart-is-a-lonely-hunter
+B011,11,The Heart Is A Lonely Hunter,Carson McCullers,2020,Radio,https://www.bbc.co.uk/programmes/m000gd7p
+B027,12,The Awakening,Kate Chopin,1981,Film: The End of August,https://en.wikipedia.org/wiki/The_End_of_August
+B027,12,The Awakening,Kate Chopin,1991,Film: Grand Isle,https://en.wikipedia.org/wiki/Grand_Isle_(1991_film)
+B013,13,A Lesson Before Dying,Ernest Gaines,1999,TV film,https://www.imdb.com/title/tt0179940/
+B013,13,A Lesson Before Dying,Ernest Gaines,2000,Stage,https://www.concordtheatricals.com/p/12888/a-lesson-before-dying
+B009,14,Gone With the Wind,Margaret Mitchell,1939,Film,https://www.imdb.com/title/tt0031381/
+B009,14,Gone With the Wind,Margaret Mitchell,1970,Musical,https://en.wikipedia.org/wiki/Scarlett_(musical)
+B009,14,Gone With the Wind,Margaret Mitchell,1977,"Stage, Japan",https://www.takawiki.com/tiki-index.php?page=Gone+With+the+Wind+%28Star+1977%29
+B009,14,Gone With the Wind,Margaret Mitchell,2003,"Musical, France",https://www.themoviedb.org/movie/494233-autant-en-emporte-le-vent
+B009,14,Gone With the Wind,Margaret Mitchell,2007,Stage,https://www.theguardian.com/stage/2008/apr/23/theatre2
+B009,14,Gone With the Wind,Margaret Mitchell,2008,Musical,https://en.wikipedia.org/wiki/Gone_with_the_Wind_(musical)
+B009,14,Gone With the Wind,Margaret Mitchell,2013,Stage,https://www.winnipegfreepress.com/arts-and-life/entertainment/arts/2013/01/05/here-with-the-january-wind
+B014,15,Cold Mountain,Charles Frazier,2003,Film,https://www.imdb.com/title/tt0159365/
+B014,15,Cold Mountain,Charles Frazier,2015,Opera,https://en.wikipedia.org/wiki/Cold_Mountain_(opera)
+B016,16,A Confederacy of Dunces,John Kennedy Toole,1984,Stage,https://ladigitalmedia.org/video_v2/asset-detail/LSWI-0725-04_Dunces
+B016,16,A Confederacy of Dunces,John Kennedy Toole,2013,Radio,https://www.bbc.co.uk/programmes/b01r55wx
+B016,16,A Confederacy of Dunces,John Kennedy Toole,2015,Stage,https://artsfuse.org/137338/fuse-theater-review-a-confederacy-of-dunces-a-genial-comic-uprising/
+B015,19,Deliverance,James Dickey,1972,Film,https://www.imdb.com/title/tt0068473/
+B019,24,A Death in the Family,James Agee,1960,Broadway,https://www.ibdb.com/broadway-production/all-the-way-home-2273
+B019,24,A Death in the Family,James Agee,1963,Film,https://www.imdb.com/title/tt0056818/
+B019,24,A Death in the Family,James Agee,1971,TV,https://www.imdb.com/title/tt0196328/
+B019,24,A Death in the Family,James Agee,1981,TV,https://www.imdb.com/title/tt0173629/
+B019,24,A Death in the Family,James Agee,1983,Opera,https://www.albanyrecords.com/catalog/troy0395/
+B019,24,A Death in the Family,James Agee,2002,TV,https://www.imdb.com/title/tt0251042/
+B019,24,A Death in the Family,James Agee,2022,Musical,https://en.wikipedia.org/wiki/Knoxville_(musical)
+B023,26,The Underground Railroad,Colson Whitehead,2021,TV series,https://www.imdb.com/title/tt6704972/
+B037,28,Sanctuary,William Faulkner,1933,Film: The Story of Temple Drake,https://www.imdb.com/title/tt0024617/
+B037,28,Sanctuary,William Faulkner,1961,Film,https://www.imdb.com/title/tt0055402/
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,1957,TV: The Life You Save May Be Your Own,https://letterboxd.com/film/the-life-you-save-may-be-your-own/
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,1974,Film: A Circle in the Fire,https://www.imdb.com/title/tt0276865/
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,1977,TV: The Displaced Person,https://www.imdb.com/title/tt0074413/
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,1992,Film: Black Hearts Bleed Red,https://www.imdb.com/title/tt1866929/
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,2001,Stage: Everything That Rises Must Converge,https://www.colombari.org/productions/everything-that-rises-must-converge
+B029,29,The Complete Stories of Flannery O'Connor,Flannery O'Connor,2023,Film: Wildcat,https://www.imdb.com/title/tt26442871/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1959,TV: Why I Live at the P.O.,https://www.imdb.com/title/tt29544292/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1968,Stage: A Season of Dreams,https://www.pbs.org/video/a-season-of-dreams-1971-o26ylg/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1971,TV: A Season of Dreams,https://www.pbs.org/video/a-season-of-dreams-1971-o26ylg/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1979–85,Stage,https://finding.mdah.ms.gov/manuscripts/z0301000-series34
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1987,TV: The Wide Net,https://www.imdb.com/title/tt0120511/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1989,Film: The Hitch-Hikers,https://www.imdb.com/title/tt0209026/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1994,Film: A Worn Path,https://www.imdb.com/title/tt0303241/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1996,Film: The Key,https://www.imdb.com/title/tt0140311/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,1998,Film: Why I Live at the P.O.,https://www.imdb.com/title/tt0473564/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,2008,Film: The Whistle,https://www.imdb.com/title/tt1395732/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,2009,Film: A Visit of Charity,https://www.imdb.com/title/tt1427827/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,2010,Film: The Purple Hat,https://www.imdb.com/title/tt1568160/
+B030,32,The Collected Stories of Eudora Welty,Eudora Welty,2022,Opera: Why I Live at the P.O.,https://www.urbanarias.org/why-i-live-at-the-p-o/
+B031,33,Native Son,Richard Wright,1941,Broadway,https://www.ibdb.com/broadway-production/native-son-1089
+B031,33,Native Son,Richard Wright,1951,Film,https://www.imdb.com/title/tt0042781/
+B031,33,Native Son,Richard Wright,1986,Film,https://www.imdb.com/title/tt0091613/
+B031,33,Native Son,Richard Wright,2006,Stage,https://variety.com/2006/legit/reviews/native-son-1200512206/
+B031,33,Native Son,Richard Wright,2014,Stage,https://www.courttheatre.org/season-tickets/2014-2015-season/native-son/
+B031,33,Native Son,Richard Wright,2019,Film,https://www.imdb.com/title/tt6566768/
+B068,34,Roots: The Saga of an American Family,Alex Haley,1977,TV series,https://www.imdb.com/title/tt0075572/
+B068,34,Roots: The Saga of an American Family,Alex Haley,2007,Radio,https://www.bbc.co.uk/programmes/m00146gh
+B068,34,Roots: The Saga of an American Family,Alex Haley,2016,TV series,https://www.imdb.com/title/tt3315386/
+B033,35,Bastard Out of Carolina,Dorothy Allison,1996,TV film,https://www.imdb.com/title/tt0115633/
+B035,36t,Wise Blood,Flannery O'Connor,1979,Film,https://www.imdb.com/title/tt0080140/
+B035,36t,Wise Blood,Flannery O'Connor,2015,Opera,https://www.newfocusrecordings.com/catalogue/anthony-gatto-wise-blood/
+B040,36t,The Member Of The Wedding,Carson McCullers,1950,Broadway,https://www.playbill.com/article/usa-network-heading-for-a-wedding-jan-29-com-69432
+B040,36t,The Member Of The Wedding,Carson McCullers,1952,Film,https://en.wikipedia.org/wiki/The_Member_of_the_Wedding_(film)
+B040,36t,The Member Of The Wedding,Carson McCullers,1958,TV,https://en.wikipedia.org/wiki/The_Member_of_the_Wedding_(film)
+B040,36t,The Member Of The Wedding,Carson McCullers,1971,Musical: F. Jasmine Addams,https://www.broadwayworld.com/shows/F.-Jasmine-Addams-8695.html
+B040,36t,The Member Of The Wedding,Carson McCullers,1982,TV,https://www.imdb.com/title/tt0174017/
+B040,36t,The Member Of The Wedding,Carson McCullers,1997,TV film,https://tcm.com/tcmdb/title/472086/the-member-of-the-wedding
+B049,39,The Road,Cormac McCarthy,2009,Film,https://www.imdb.com/title/tt0898367/
+B041,40,The Old Forest and Other Stories,Peter Taylor,1985,TV: The Old Forest,https://www.imdb.com/title/tt0379413/
+B032,41,The March,E. L. Doctorow,2012,Stage,https://www.theatreinchicago.com/the-march/4736/
+B047,42,Uncle Tom’s Children,Richard Wright,1996,"TV film: Long Black Song, in America’s Dream",https://en.wikipedia.org/wiki/America%27s_Dream
+B034,43,The Nickel Boys,Colson Whitehead,2024,Film,https://www.imdb.com/title/tt23055660/
+B055,44,The Collected Stories of Katherine Anne Porter,Katherine Anne Porter,1948,Radio,https://www.youtube.com/watch?v=3E55i6dcW3c
+B055,44,The Collected Stories of Katherine Anne Porter,Katherine Anne Porter,1966,TV: Noon Wine,https://www.imdb.com/title/tt0209186/
+B055,44,The Collected Stories of Katherine Anne Porter,Katherine Anne Porter,1980,TV: The Jilting of Granny Weatherall,https://www.imdb.com/title/tt0080959/
+B055,44,The Collected Stories of Katherine Anne Porter,Katherine Anne Porter,1985,TV: Noon Wine,https://www.imdb.com/title/tt0089701/
+B036,46,Paris Trout,Pete Dexter,1991,TV film,https://www.imdb.com/title/tt0102638/
+B043,53,Go Tell it on the Mountain,James Baldwin,1985,TV film,https://www.imdb.com/title/tt2354049/
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1917,Film,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1930,Film,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1936,"Film, Soviet Union",https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1938,Film,https://www.imdb.com/title/tt0029844/
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1956,TV musical,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1960,"TV series, UK",https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1960,"Musical, London",https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1973,Film musical,https://www.imdb.com/title/tt0070814/
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1973,TV film,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1980,TV series,https://www.imdb.com/title/tt0168391/
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1981,"TV series, Soviet Union",https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1986,TV film,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,1995,Film: Tom and Huck,https://www.imdb.com/title/tt0112302/
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2000,Film,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2001,Broadway musical,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_(musical)
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2011,"Film, Germany",https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2011,Stage: ballet,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2014,Film: Tom Sawyer & Huckleberry Finn,https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer
+B076,54,The Adventures of Tom Sawyer,Mark Twain,2023,Opera,https://www.komische-oper-berlin.de/en/what/a-z/tom-sawyer/
+B108,57,Pudd'nhead Wilson,Mark Twain,1916,"Film, now lost",https://catalog.afi.com/Film/1880-PUDD'NHEAD-WILSON
+B108,57,Pudd'nhead Wilson,Mark Twain,1984,TV film,https://tcm.com/tcmdb/title/470909/puddnhead-wilson
+B046,58,"Look Homeward, Angel",Thomas Wolfe,1957,Broadway,"https://en.wikipedia.org/wiki/Look_Homeward,_Angel_(play)"
+B046,58,"Look Homeward, Angel",Thomas Wolfe,1972,TV,https://www.imdb.com/name/nm0295786/
+B046,58,"Look Homeward, Angel",Thomas Wolfe,1978,Broadway musical: Angel,https://www.ibdb.com/person.php?id=7092
+B073,59,Tobacco Road,Erskine Caldwell,1933,Broadway,https://www.ibdb.com/broadway-production/1065
+B073,59,Tobacco Road,Erskine Caldwell,1941,Film,https://en.wikipedia.org/wiki/Tobacco_Road_(novel)
+B051,60,The Firm,John Grisham,1993,Film,https://www.imdb.com/title/tt0106918/
+B059,65,The Reivers,William Faulkner,1969,Film,https://www.imdb.com/title/tt0064886/
+B342,66,The Killer Angels,Michael Shaara,1993,Film: Gettysburg,https://www.imdb.com/title/tt0107007/
+B092,68,The Good Lord Bird,James McBride,2020,TV series,https://www.imdb.com/title/tt3673480/
+B061,69,Collected Stories of William Faulkner,William Faulkner,1954,TV: Barn Burning,https://www.imdb.com/title/tt0713888/
+B061,69,Collected Stories of William Faulkner,William Faulkner,1958,"Film: The Long, Hot Summer",https://www.imdb.com/title/tt0051878/
+B061,69,Collected Stories of William Faulkner,William Faulkner,1980,TV: Barn Burning,https://www.imdb.com/title/tt0080417/
+B061,69,Collected Stories of William Faulkner,William Faulkner,1983,Film: A Rose for Emily,https://www.imdb.com/title/tt0282923/
+B061,69,Collected Stories of William Faulkner,William Faulkner,1983,Play: A Rose for Emily,https://www.dramaticpublishing.com/browse/a-rose-for-emily
+B061,69,Collected Stories of William Faulkner,William Faulkner,2003,Film: Two Soldiers,https://www.imdb.com/title/tt0304858/
+B743,70,The Marrow of Tradition,Charles W. Chesnutt,2003,Radio,https://en.wikipedia.org/wiki/The_Marrow_of_Tradition
+B740,71,The Conjure Woman,Charles W. Chesnutt,1926,"Film, now lost",https://en.wikipedia.org/wiki/The_Conjure_Woman_(film)
+B083,73,Serena,Ron Rash,2014,Film,https://www.imdb.com/title/tt1247690/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1852,Stage: the “Tom shows”,https://en.wikipedia.org/wiki/Tom_show
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1903,Film,https://www.imdb.com/title/tt0000471/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1910,Film,https://www.imdb.com/title/tt0001432/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1910,Film,https://www.imdb.com/title/tt0348277/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1914,Film,https://www.imdb.com/title/tt0004743/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1927,Film,https://www.imdb.com/title/tt0018524/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1933,Broadway,https://www.ibdb.com/broadway-production/uncle-toms-cabin-9707
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1955,TV,https://www.imdb.com/title/tt8159140/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1963,"TV, France",https://www.imdb.com/title/tt0302391/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1965,Film,https://www.imdb.com/title/tt0059545/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1969,"TV series, Brazil",https://www.imdb.com/title/tt0209566/
+B067,80,Uncle Tom's Cabin,Harriet Beecher Stowe,1987,TV film,https://www.imdb.com/title/tt0094213/
+B746,83,A Night in Acadie,Kate Chopin,2009,Film: A Respectable Woman,https://www.katechopin.org/kate-chopin-ripe-figs-film/
+B086,84,A Good Man Is Hard to Find,Flannery O'Connor,1957,TV: The Life You Save May Be Your Own,https://letterboxd.com/film/the-life-you-save-may-be-your-own/
+B086,84,A Good Man Is Hard to Find,Flannery O'Connor,1974,Film: A Circle in the Fire,https://www.imdb.com/title/tt0276865/
+B086,84,A Good Man Is Hard to Find,Flannery O'Connor,1977,TV: The Displaced Person,https://www.imdb.com/title/tt0074413/
+B086,84,A Good Man Is Hard to Find,Flannery O'Connor,1992,Film: Black Hearts Bleed Red,https://www.imdb.com/title/tt1866929/
+B086,84,A Good Man Is Hard to Find,Flannery O'Connor,2020,Film: A Good Man Is Hard to Find,https://www.imdb.com/title/tt13911446/
+B071,85,The Yearling,Marjorie Kinnan Rawlings,1946,Film,https://www.imdb.com/title/tt0039111/
+B071,85,The Yearling,Marjorie Kinnan Rawlings,1965,Broadway musical,https://ovrtur.com/show/121394
+B071,85,The Yearling,Marjorie Kinnan Rawlings,1983,"TV series, Japan",https://www.imdb.com/title/tt0305053/
+B071,85,The Yearling,Marjorie Kinnan Rawlings,1994,TV film,https://www.imdb.com/title/tt0111792/
+B341,87t,Middle Passage,Charles Johnson,2022,Stage,https://lifelinetheatre.com/performances/2021-2022/middle-passage-2022/
+B738,87t,The Grandissimes,George Washington Cable,1904,Opera: Koanga,https://www.rohcollections.org.uk/work.aspx?work=1390
+B353,92,The Red Badge of Courage,Stephen Crane,1951,Film,https://catalog.afi.com/Film/50262-THE-RED-BADGE-OF-COURAGE
+B353,92,The Red Badge of Courage,Stephen Crane,1974,TV film,https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage_(1974_film)
+B097,94t,Everything That Rises Must Converge,Flannery O'Connor,2001,Stage,https://www.colombari.org/productions/everything-that-rises-must-converge
+B080,97,A Christmas Memory,Truman Capote,1966,TV,https://www.pcs.org/features/the-world-of-the-play-a-christmas-memory
+B080,97,A Christmas Memory,Truman Capote,1991,Stage: Holiday Memories,https://en.wikipedia.org/wiki/A_Christmas_Memory
+B080,97,A Christmas Memory,Truman Capote,1992,Opera,https://en.wikipedia.org/wiki/A_Christmas_Memory
+B080,97,A Christmas Memory,Truman Capote,1997,TV film,https://en.wikipedia.org/wiki/A_Christmas_Memory
+B080,97,A Christmas Memory,Truman Capote,2010,Musical,https://en.wikipedia.org/wiki/A_Christmas_Memory
+B082,100,The Help,Kathryn Stockett,2009,Radio,https://www.bbc.co.uk/programmes/b00lnkr6
+B082,100,The Help,Kathryn Stockett,2011,Film,https://www.imdb.com/title/tt1454029/
+B084,101,"Roll of Thunder, Hear My Cry",Mildred D. Taylor,1978,TV series,https://www.imdb.com/title/tt0078173/
+B084,101,"Roll of Thunder, Hear My Cry",Mildred D. Taylor,1998,Play,https://www.youthplays.com/play/roll-of-thunder-hear-my-cry-by-ed-shockley-64
+B125,103t,Because of Winn-Dixie,Kate DiCamillo,2005,Film,https://en.wikipedia.org/wiki/Because_of_Winn-Dixie_(film)
+B125,103t,Because of Winn-Dixie,Kate DiCamillo,2013,Musical,https://en.wikipedia.org/wiki/Because_of_Winn-Dixie
+B088,105,A Man in Full,Tom Wolfe,2024,TV series,https://www.imdb.com/title/tt15845610/
+B089,106,The Grass Harp,Truman Capote,1952,Broadway,https://www.ibdb.com/broadway-production/the-grass-harp-2057
+B089,106,The Grass Harp,Truman Capote,1971,Musical,https://www.concordtheatricals.com/p/44756/the-grass-harp-musical
+B089,106,The Grass Harp,Truman Capote,1995,Film,https://www.imdb.com/title/tt0113211/
+B124,108,Bridge to Terabithia,Katherine Paterson,1985,TV film,https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(1985_film)
+B124,108,Bridge to Terabithia,Katherine Paterson,2007,Film,https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(2007_film)
+B091,109,The Secret Life of Bees,Sue Monk Kidd,2008,Film,https://www.imdb.com/title/tt0416212/
+B091,109,The Secret Life of Bees,Sue Monk Kidd,2019,Musical,https://en.wikipedia.org/wiki/The_Secret_Life_of_Bees_(musical)
+B093,110,Sounder,William H. Armstrong,1972,Film,https://www.imdb.com/title/tt0069303/
+B093,110,Sounder,William H. Armstrong,2003,TV film,https://www.imdb.com/title/tt0324030/
+B099,114,A Time to Kill,John Grisham,1996,Film,https://www.bfi.org.uk/features/where-begin-with-john-grisham-screen
+B813,117,The Night of the Hunter,Davis Grubb,1955,Film,https://catalog.afi.com/Film/51604-THE-NIGHT-OF-THE-HUNTER
+B813,117,The Night of the Hunter,Davis Grubb,1991,TV film,https://en.wikipedia.org/wiki/Night_of_the_Hunter_(1991_film)
+B813,117,The Night of the Hunter,Davis Grubb,2004,Musical,https://en.wikipedia.org/wiki/The_Night_of_the_Hunter_(novel)
+B813,117,The Night of the Hunter,Davis Grubb,2023,"Stage, Chicago",https://en.wikipedia.org/wiki/The_Night_of_the_Hunter_(novel)
+B101,118,Requiem for a Nun,William Faulkner,1956,"Stage, Paris",https://www.persee.fr/doc/ranam_0557-6989_1968_num_2_1_1839
+B101,118,Requiem for a Nun,William Faulkner,1957,"Stage, London",https://livingarchive.royalcourttheatre.com/plays/requiem-for-a-nun/
+B101,118,Requiem for a Nun,William Faulkner,1959,Broadway,https://www.ibdb.com/broadway-production/requiem-for-a-nun-2070
+B101,118,Requiem for a Nun,William Faulkner,1965,"TV, Germany",https://www.imdb.com/title/tt0869123/
+B101,118,Requiem for a Nun,William Faulkner,1975,TV,https://www.imdb.com/title/tt1879036/
+B101,118,Requiem for a Nun,William Faulkner,2014,Opera,https://seenandheard-international.com/2014/06/teatro-colon-premieres-strasnoys-requiem/
+B126,119,Shiloh,Phyllis Reynolds Naylor,1996,Film,https://cinema.ucla.edu/events/shiloh-2023-03-05
+B804,120,The Hidden Hand,E. D. E. N. Southworth,1800s,More than forty stage versions,https://www.encyclopedia.com/arts/culture-magazines/hidden-hand
+B804,120,The Hidden Hand,E. D. E. N. Southworth,1860,"Play, London: Capitola","https://esat.sun.ac.za/index.php/The_Masked_Mother,_or_The_Hidden_Hand"
+B129,121t,A Walk on the Wild Side,Nelson Algren,1962,Film,https://www.imdb.com/title/tt0056671/
+B129,121t,A Walk on the Wild Side,Nelson Algren,1988,Stage,https://backalleytheatre.org/a-walk-on-the-wild-side/
+B742,123t,The House Behind the Cedars,Charles W. Chesnutt,c. 1925,"Film, now lost",https://catalog.afi.com/Film/1515-THE-HOUSE-BEHIND-THE-CEDARS
+B742,123t,The House Behind the Cedars,Charles W. Chesnutt,1932,Film: Veiled Aristocrats,https://www.tcm.com/articles/1227383/veiled-aristocrats
+B104,125,Scarlet Sister Mary,Julia Peterkin,1930,Broadway,https://playbill.com/production/scarlet-sister-mary-ethel-barrymore-theatre-vault-0000004457
+B805,126,"Other Voices, Other Rooms",Truman Capote,1995,Film,https://tcm.com/tcmdb/title/443709/other-voices-other-rooms
+B107,130,Band of Angels,Robert Penn Warren,1957,Film,https://www.imdb.com/title/tt0050166/
+B109,131t,The Dollmaker,Harriette Arnow,1984,TV film,https://www.imdb.com/title/tt0087160/
+B756,131t,Uncle Remus,Joel Chandler Harris,1946,Film: Song of the South,https://tcm.com/tcmdb/title/90871/wd
+B756,131t,Uncle Remus,Joel Chandler Harris,1991,TV film: Brer Rabbit Tales,https://en.wikipedia.org/wiki/Uncle_Remus
+B756,131t,Uncle Remus,Joel Chandler Harris,2006,Film: The Adventures of Brer Rabbit,https://en.wikipedia.org/wiki/Uncle_Remus
+B274,133,To Have and to Hold,Mary Johnston,1901,"Stage, New York",https://catalog.afi.com/Film/16872-TO-HAVE-AND-TO-HOLD
+B274,133,To Have and to Hold,Mary Johnston,1916,"Film, now lost",https://catalog.afi.com/Film/16872-TO-HAVE-AND-TO-HOLD
+B274,133,To Have and to Hold,Mary Johnston,1922,Film,https://catalog.afi.com/Film/12747-TO-HAVE-AND-TO-HOLD
+B695,135,The Wild Palms,William Faulkner,1958,TV: Old Man,https://interviews.televisionacademy.com/news/50-years-ago-today-playhouse-90-presented-old-man
+B695,135,The Wild Palms,William Faulkner,1997,TV film: Old Man,https://www.allmovie.com/movie/the-old-man-v178295
+B113,138t,In This Our Life,Ellen Glasgow,1942,Film,https://www.imdb.com/title/tt0034890/
+B831,143,Hoot,Carl Hiaasen,2006,Film,https://en.wikipedia.org/wiki/Hoot_(novel)
+B117,144t,The View from Pompey's Head,Hamilton Basso,1955,Film,https://www.imdb.com/title/tt0048788/
+B118,144t,White People,Allan Gurganus,1997,TV,https://www.imdb.com/title/tt0123228/
+B119,146t,Home from the Hill,William Humphrey,1960,Film,https://www.imdb.com/title/tt0053917/
+B791,154,A Curtain of Green,Eudora Welty,2022,Opera: Why I Live at the P.O.,https://www.urbanarias.org/why-i-live-at-the-p-o/
+B131,156,A Painted House,John Grisham,2003,TV film,https://www.imdb.com/title/tt0362001/
+B134,159,The Client,John Grisham,1994,Film,https://egrove.olemiss.edu/exhibit/exhibits/mississippi-matin%C3%A9e/letter-grisham-to-clark/
+B134,159,The Client,John Grisham,1995,TV series,https://egrove.olemiss.edu/exhibit/exhibits/mississippi-matin%C3%A9e/letter-grisham-to-clark/
+B169,160,The Dog of the South,Charles Portis,2015,Stage,https://book-it.org/about/the-dog-of-the-south/
+B780,161t,Child of God,Cormac McCarthy,2013,Film,https://en.wikipedia.org/wiki/Child_of_God
+B140,167,Kindred,Octavia E. Butler,2022,TV series,https://www.npr.org/2022/12/19/1144118630/kindred-brings-octavia-butler-to-the-screen-for-the-first-time
+B189,168,Ninety-Two in the Shade,Thomas McGuane,1975,Film,https://www.imdb.com/title/tt0072594/
+B784,169t,A Gathering of Old Men,Ernest Gaines,1987,TV film,https://en.wikipedia.org/wiki/A_Gathering_of_Old_Men_(film)
+B135,171,Annihilation,Jeff VanderMeer,2018,Film,https://flamingomag.com/2017/11/23/jeff-vandermeer/
+B803,174,Jubilee,Margaret Walker,1976,Opera,https://exhibitions.library.columbia.edu/exhibits/show/kay/operas/jubilee
+B630,176,The Autobiography of Miss Jane Pittman,Ernest Gaines,1974,TV film,https://en.wikipedia.org/wiki/The_Autobiography_of_Miss_Jane_Pittman_(film)
+B147,177t,The Liberation of Lord Byron Jones,Jesse Hill Ford,1970,Film,https://www.imdb.com/title/tt0065979/
+B192,181t,Summer of the Swans,Betsy Byars,1974,TV film: Sara’s Summer of the Swans,https://thetvdb.com/series/the-abc-afterschool-special/episodes/206164
+B830,187,Jacob Have I Loved,Katherine Paterson,1989,TV film,https://tcm.com/tcmdb/title/466725/jacob-have-i-loved
+B150,188,The Notebook,Nicholas Sparks,2004,Film,https://en.wikipedia.org/wiki/The_Notebook
+B150,188,The Notebook,Nicholas Sparks,2024,Broadway musical,https://en.wikipedia.org/wiki/The_Notebook_(musical)
+B396,190,Paper Towns,John Green,2015,Film,https://www.templehillent.com/films/paper-towns/
+B350,191,Where the Red Fern Grows,Wilson Rawls,1974,Film,https://en.wikipedia.org/wiki/Where_the_Red_Fern_Grows
+B350,191,Where the Red Fern Grows,Wilson Rawls,2003,Film,https://en.wikipedia.org/wiki/Where_the_Red_Fern_Grows
+B817,194t,Chiefs,Stuart Woods,1983,TV series,https://tcm.com/tcmdb/title/420409/chiefs
+B154,196t,The Chamber,John Grisham,1996,Film,https://www.bfi.org.uk/features/where-begin-with-john-grisham-screen
+B154,196t,The Chamber,John Grisham,2011,"Stage, Washington, D.C.",https://en.wikipedia.org/wiki/A_Time_to_Kill_(Grisham_novel)
+B154,196t,The Chamber,John Grisham,2013,Broadway,https://en.wikipedia.org/wiki/A_Time_to_Kill_(Grisham_novel)
