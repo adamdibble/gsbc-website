@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.greatsouthernbookclub.com/sitemap.xml
